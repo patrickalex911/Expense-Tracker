@@ -1,0 +1,9 @@
+.container{
+    background-color: rgb(18, 18, 56);
+    color: white;
+    width: 35%;
+    margin: 0 auto;
+    text-align: center;
+    height: 60vh;
+    font-family: 'Courier New', Courier, monospace;
+}
